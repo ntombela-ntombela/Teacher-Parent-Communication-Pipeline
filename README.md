@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="mvaba_banner.jpg" alt="Parent Alert Engine Banner" width="100%">
+</p>
+
+
+
+
 <h1 align="center">Parent Alert Engine</h1>
 
 <p align="center"><strong>Helping Parents Know Sooner, So They Can Help Sooner.</strong></p>
@@ -10,7 +17,7 @@
 
 <p>Right now, this is how it usually works:</p>
 
-<p>A child stops coming to school. Or a child starts failing assignments. The parent does not know. The teacher is busy with 40 other learners. The school only tells the parent at the end of the term, when the report card comes out.</p>
+<p>A child stops coming to school. Or a child starts failing assignments. The parent does not know. The teacher is busy with 40+ other learners. The school only tells the parent at the end of the term, when the report card comes out.</p>
 
 <p>By then, the child has already missed weeks of lessons. The marks have already dropped. And the parent is left asking, "Why didn't anyone tell me earlier?"</p>
 
@@ -22,11 +29,11 @@
 
 <h2>The Solution</h2>
 
-<p>Parent Alert Engine keeps parents in the loop, in real time.</p>
+<p>Teacher-Parent-Communication-Pipeline (TPCP) keeps parents in the loop, in real time.</p>
 
 <p>Instead of waiting for the end-of-term report, parents get to see what is happening <strong>while</strong> it is happening.</p>
 
-<p>Here is what it does, in simple terms:</p>
+<p>Here is what the communication pipeline does:</p>
 
 <ul>
   <li><strong>1. If a child is not at school, the parent knows.</strong><br>
@@ -72,13 +79,13 @@
 <ul>
   <li><strong>For Parents:</strong> You don't need to wait for a parents' meeting to know how your child is doing. You will know, week by week.</li>
   <li><strong>For Teachers:</strong> You don't need to chase parents one by one. You share the information once, and every parent can see it.</li>
-  <li><strong>For Principals &amp; Schools:</strong> You get a school where parents are involved, learners are more accountable, and problems are caught early — before they become failures.</li>
+  <li><strong>For Principals &amp; Schools:</strong> You get a school where parents are involved, learners are more accountable, and problems are caught early.</li>
 </ul>
 
 <hr>
 
 <h2>Where We Are Now</h2>
 
-<p>This is the first version of Parent Alert Engine. Right now, we are building the foundation: a safe place to store learner, parent, teacher and attendance information, so that we can reliably share the right information with the right parent at the right time.</p>
+<p>This is the first version of TPCP. Right now, we are building the foundation: a safe place to store learner, parent, teacher and attendance information, so that we can reliably share the right information with the right parent at the right time.</p>
 
-<p>We are starting with South African high schools, because that is where we see this problem every day.</p>
+<p>We are starting with South African township high schools, because that is where we see this problem every day.</p>
