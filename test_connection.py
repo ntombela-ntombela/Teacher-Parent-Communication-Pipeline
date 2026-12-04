@@ -14,11 +14,11 @@ try:
 
     cur.execute("SELECT version();")
     # Send a SQL command: "What version of Postgres are you?"
-    # Why? We use this because it works even if you have NO tables yet.
+    # Use this because it works even if you have NO tables yet.
     
 
     row = cur.fetchone()
-    # fetchone() = Get the first  row back from Postgres.
+    # fetchone() = Get the first  row from Postgres.
 
     print("CONNECTED TO POSTGRES!")
     print(row['version'])
@@ -36,4 +36,4 @@ except Exception as e:
 
     print("FAILED TO CONNECT")
     print(e)
-    # Print the error so i can debug
+    # Print the error to debug
